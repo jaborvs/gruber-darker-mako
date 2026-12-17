@@ -1,0 +1,16 @@
+# Gruber Darker for mako, from the palette of blazkowolf/gruber-darker.nvim.
+# Include it at the top of ~/.config/mako/config, before any [criteria] section:
+#   include=~/.config/mako/themes/gruber-darker
+
+background-color=#181818
+text-color=#e4e4e4
+border-color=#453d41
+progress-color=over #453d41
+
+# Low urgency: quieter text
+[urgency=low]
+text-color=#95a99f
+
+# High urgency: red border
+[urgency=high]
+border-color=#f43841
