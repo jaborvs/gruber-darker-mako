@@ -31,6 +31,7 @@ Run `makoctl reload` to apply it.
 - [gruber-darker-swaylock](https://github.com/jaborvs/gruber-darker-swaylock): the lock screen.
 - [gruber-darker-omp](https://github.com/jaborvs/gruber-darker-omp): the omp coding agent.
 - [gruber-minimal-obsidian](https://github.com/jaborvs/gruber-minimal-obsidian): a minimal Obsidian theme.
+- [gruber-darker-minimal](https://github.com/jaborvs/gruber-darker-minimal): the zsh prompt.
 
 ## Credits
 
